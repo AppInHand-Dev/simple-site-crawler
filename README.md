@@ -156,7 +156,7 @@ project-root/
 
 ### 📜 Provenance and License
 - **Provenance**: code was developed and tested by the repository owner with automated assistance for parts of the implementation; the owner reviewed and adapted the result.
-- **License**: this project is released under the **MIT License**. See the `[Sembra che non fosse sicuro mostrare il risultato. Cambiamo le cose e facciamo un altro tentativo.]` file for details.
+- **License**: this project is released under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
 
